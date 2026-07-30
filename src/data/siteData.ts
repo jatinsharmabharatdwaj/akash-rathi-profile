@@ -12,7 +12,7 @@ export const siteData = {
     about:
       "With extensive experience in documentation and property-related processes, Akash Rathi assists individuals with court documentation, property paperwork, registrations, and other administrative requirements. The focus is on providing clear, reliable, and convenient assistance throughout the documentation process.",
 
-    experience: "15+ Years",
+    experience: "5+ Years",
     clients: "500+",
     servicesCompleted: "1000+",
   },
